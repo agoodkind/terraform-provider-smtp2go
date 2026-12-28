@@ -1,0 +1,13 @@
+/bin/
+/dist/
+/terraform-provider-smtp2go
+.DS_Store
+.make/
+/.cache_ggshield
+go.work
+go.work.sum
+!.golangci-lint-baseline.txt
+!.gocyclo-baseline.txt
+!.deadcode-baseline.txt
+!.staticcheck-extra-baseline.txt
+!.go-mk-applied-notices
